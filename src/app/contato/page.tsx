@@ -4,8 +4,8 @@ const mapEmbed =
   "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11945.104423841667!2d-8.616658976802809!3d41.541618651071474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd24530024fb2d75%3A0x654f8150f2dea916!2sIgreja%20%7C%20Comunidade%20Batista%20em%20Barcelos%20%7C%20CBB!5e0!3m2!1spt-PT!2spt!4v1779209156984!5m2!1spt-PT!2spt";
 
 const contactos = [
-  { label: "Telefone", valor: "+351 000 000 000", href: "tel:+351000000000" },
-  { label: "E-mail", valor: "email@exemplo.com", href: "mailto:email@exemplo.com" },
+  { label: "Telefone", valor: "+351 910 954 489", href: "tel:+351000000000" },
+  { label: "E-mail", valor: "emaildasecretariacbb@gmail.com", href: "mailto:emaildasecretariacbb@gmail.com" },
   { label: "Instagram", valor: "@comunidadebatistaembarcelos", href: "https://www.instagram.com/comunidadebatistaembarcelos/" },
 ];
 

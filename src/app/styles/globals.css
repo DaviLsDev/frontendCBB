@@ -1154,7 +1154,7 @@ body {
   text-decoration: underline;
 }
 
-/* --- Pequenos Grupos --- */
+
 .pg-lista {
   display: grid;
   grid-template-columns: 1fr;

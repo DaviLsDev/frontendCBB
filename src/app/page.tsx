@@ -68,7 +68,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ONDE NOS ENCONTRAR */}
+
       <section className="section-gray" id="onde-encontrar">
         <div className="container">
           <div className="section-line" />
@@ -111,7 +111,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* FOOTER */}
+
       <footer className="footer">
         <div className="footer-inner">
           <div>

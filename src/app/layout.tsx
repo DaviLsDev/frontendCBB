@@ -13,8 +13,21 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Igreja Evangélica",
-  description: "Site institucional e missionário",
+  title: {
+    default: "Comunidade Batista em Barcelos",
+    template: "%s | Comunidade Batista em Barcelos",
+  },
+  description:
+    "Comunidade Batista em Barcelos: cultos, pequenos grupos e missões. Uma igreja com história, fé e propósito.",
+  applicationName: "Comunidade Batista em Barcelos",
+  openGraph: {
+    title: "Comunidade Batista em Barcelos",
+    description:
+      "Cultos, pequenos grupos e missões em Barcelos. Venha fazer-nos uma visita!",
+    siteName: "Comunidade Batista em Barcelos",
+    locale: "pt_PT",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
