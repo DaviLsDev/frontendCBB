@@ -134,4 +134,22 @@ export const missoes: Missao[] = [
       { src: "/missoes/india-nepal-1.jpg", alt: "Crianças na escola" },
     ],
   },
+  {
+    slug: "paraguai",
+    titulo: "Paraguai",
+    paises: [{ nome: "Paraguai", codigo: "py" }],
+    continente: "América do Sul",
+    resumo: "Apoio às crianças e evangelismo.",
+    tags: ["Evangelismo", "Apoio às crianças"],
+    missionario: {
+      nome: "Sara",
+      iniciais: "S",
+      funcao: "Missionária",
+    },
+    descricao: [
+      "Missão no Paraguai com apoio às crianças e evangelismo.",
+    ],
+    acoes: ["Apoio às crianças", "Evangelismo"],
+    contactos: [{ label: "Telefone", valor: "+55 67 9284-0918" }],
+  },
 ];

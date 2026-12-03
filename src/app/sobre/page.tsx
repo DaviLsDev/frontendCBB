@@ -58,7 +58,7 @@ export default function Sobre() {
     <main>
       <Navbar />
 
-      {/* HERO */}
+
       <section className="page-hero">
         <div className="container">
           <div className="section-line-light" />
@@ -123,7 +123,7 @@ export default function Sobre() {
         </div>
       </section>
 
-      {/* VERSÍCULO EM DESTAQUE */}
+
       <section className="section-dark">
         <div className="container" style={{ textAlign: "center" }}>
           <div className="section-line-light" style={{ margin: "0 auto 24px" }} />

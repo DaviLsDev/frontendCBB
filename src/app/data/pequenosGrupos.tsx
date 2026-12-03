@@ -15,7 +15,7 @@ export const pequenosGrupos: PequenoGrupo[] = [
     frequencia: "Semanal",
     dia: "Quinta",
     hora: "20:30",
-    lider: { nome: "Nome do líder", telefone: "+351 000 000 000" },
+    lider: { nome: "Pastor Jailton", telefone: "+351 913 485 222" },
   },
   {
     slug: "uni",
@@ -24,7 +24,7 @@ export const pequenosGrupos: PequenoGrupo[] = [
     frequencia: "Semanal",
     dia: "Sábado",
     hora: "18:00",
-    lider: { nome: "Nome do líder", telefone: "+351 000 000 000" },
+    lider: { nome: "Raianne", telefone: "+351 968 899 782" },
   },
   {
     slug: "varzea",
@@ -32,7 +32,7 @@ export const pequenosGrupos: PequenoGrupo[] = [
     frequencia: "Quinzenal",
     dia: "Sábado",
     hora: "18:30",
-    lider: { nome: "Nome do líder", telefone: "+351 000 000 000" },
+    lider: { nome: "Wendell", telefone: "+351 961 468 509" },
   },
   {
     slug: "galegos-santa-maria",
@@ -40,7 +40,7 @@ export const pequenosGrupos: PequenoGrupo[] = [
     frequencia: "Quinzenal",
     dia: "Sábado",
     hora: "18:30",
-    lider: { nome: "Nome do líder", telefone: "+351 000 000 000" },
+    lider: { nome: "Breno", telefone: "+351 931 303 398" },
   },
   {
     slug: "relevantes",
@@ -49,7 +49,7 @@ export const pequenosGrupos: PequenoGrupo[] = [
     frequencia: "Quinzenal",
     dia: "Sábado",
     hora: "19:00",
-    lider: { nome: "Nome do líder", telefone: "+351 000 000 000" },
+    lider: { nome: "Pastor Italonei", telefone: "+351 912 892 912" },
   },
   {
     slug: "aliancados",
@@ -58,6 +58,6 @@ export const pequenosGrupos: PequenoGrupo[] = [
     frequencia: "Mensal",
     dia: "Sábado",
     hora: "19:00",
-    lider: { nome: "Nome do líder", telefone: "+351 000 000 000" },
+    lider: { nome: "Kleber", telefone: "+351 933 385 541" },
   },
 ];

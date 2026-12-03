@@ -47,7 +47,7 @@ export default function Contato() {
               <div className="contato-bloco">
                 <span>Cultos</span>
                 <p>
-                  Domingos às 10:30 e às 18:30
+                  Domingos às 10:30
                   <br />
                   Quartas-feiras às 20:00
                 </p>
