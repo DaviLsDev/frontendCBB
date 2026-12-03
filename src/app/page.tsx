@@ -24,13 +24,13 @@ export default function Home() {
     <main>
       <Navbar />
 
-      {/* HERO */}
+      
       <section className="hero">
         <div className="hero-inner">
           <div className="hero-line" />
           <h1>Uma igreja com história, fé e propósito</h1>
           <p>
-            Há gerações a viver o evangelho em comunidade, em Barcelos e para
+            Vivendo o evangelho em comunidade, em Barcelos e para
             além dele. Conheça a nossa história e o que nos move.
           </p>
           <div className="hero-btns">
@@ -46,7 +46,7 @@ export default function Home() {
 
       <WelcomeCarousel />
 
-      {/* IDENTIDADE */}
+
       <section className="ident-section">
         <div className="ident-bg" />
         <div className="ident-overlay" />
